@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mychoice-green: #266b22;
+  --color-mychoice-darkgreen: #1b4d18;
+  --color-mychoice-yellow: #f2b705;
+  --color-mychoice-cream: #fbf9f1;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+body {
+  background-color: var(--color-mychoice-cream);
+  color: #333333;
+}
